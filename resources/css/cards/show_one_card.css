@@ -1,0 +1,208 @@
+.card-details-container {
+    max-width: 1000px;
+    margin: 80px auto;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.gift-card {
+    flex: 1;
+    padding: 30px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    background: #fff;
+}
+
+.gift-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 35px;
+}
+
+.gift-card-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #777;
+}
+
+.gift-card-number {
+    margin-bottom: 30px;
+
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: #253745;
+}
+
+.gift-card-balance {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    margin-bottom: 30px;
+}
+
+.gift-card-balance span {
+    font-size: 13px;
+    color: #777;
+}
+
+.gift-card-balance strong {
+    font-size: 32px;
+    font-weight: 700;
+    color: #253745;
+}
+
+.gift-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+}
+
+.gift-card-info div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gift-card-info span {
+    font-size: 14px;
+    color: #777;
+}
+
+.gift-card-info strong {
+    font-size: 14px;
+    font-weight: 500;
+    color: #253745;
+}
+
+
+/* ACTIONS */
+
+.card-actions {
+    width: 180px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-top: 0;
+}
+
+.card-action {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.card-action-back {
+    background: transparent;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.card-action-back:hover {
+    background: #f5f5f5;
+}
+
+.card-action-primary {
+    background: #333;
+    color: #fff;
+}
+
+.card-action-primary:hover {
+    background: #555;
+}
+
+.card-action-danger {
+    background: #a33;
+    color: #fff;
+}
+
+.card-action-danger:hover {
+    background: #822;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .card-details-container {
+        margin: 40px auto;
+    }
+
+    .gift-card {
+        padding: 25px;
+    }
+
+    .gift-card-number {
+        font-size: 20px;
+    }
+
+    .gift-card-balance strong {
+        font-size: 28px;
+    }
+
+    .gift-card-info div {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .card-details-container {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .gift-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .gift-card-header {
+        margin-bottom: 25px;
+    }
+
+    .gift-card-number {
+        font-size: 18px;
+        letter-spacing: 1.5px;
+    }
+
+    .gift-card-info div {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3px;
+    }
+
+    .card-actions {
+        width: 100%;
+    }
+
+    .card-action {
+        text-align: center;
+    }
+}

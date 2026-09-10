@@ -1,0 +1,182 @@
+.cards-container {
+    max-width: 1000px;
+    margin: 60px auto 0;
+}
+
+.cards-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.cards-header h1 {
+    margin: 0 0 5px;
+
+    font-size: 40px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cards-header p {
+    margin: 0;
+
+    font-size: 16px;
+    color: #777;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background: #333;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #555;
+}
+
+
+/* CARDS */
+
+.cards-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    margin-bottom: 30px;
+}
+
+.card-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 30px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    background: #fff;
+
+    text-decoration: none;
+    color: #333;
+
+    transition: 0.2s;
+}
+
+.card-item:hover {
+    border-color: #aaa;
+    background: #fafafa;
+    transform: translateY(-2px);
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 100%;
+}
+
+.gift-card-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #777;
+}
+
+.card-number {
+    margin: 0;
+
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: #253745;
+}
+
+.card-details {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    font-size: 14px;
+    color: #777;
+}
+
+.card-details strong {
+    font-weight: 500;
+    color: #333;
+}
+
+
+/* PAGINATION */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .cards-container {
+        margin-top: 40px;
+    }
+
+    .cards-header {
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .cards-header h1 {
+        font-size: 32px;
+    }
+
+    .card-item {
+        padding: 20px;
+    }
+
+    .card-details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .cards-container {
+        margin-top: 30px;
+    }
+
+    .cards-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        text-align: center;
+    }
+
+    .card-number {
+        font-size: 18px;
+        letter-spacing: 1.5px;
+    }
+}

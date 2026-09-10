@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+@import 'layouts/layout.css';
+@import 'auth/auth.css';
+@import 'cards/show.css';
+@import 'cards/create.css';
+@import 'cards/edit.css';
+@import 'cards/show_one_card.css';
+@import 'vendor/pagination.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.error-message {
+    max-width: 1000px;
+    margin: 20px auto 0;
+    padding: 12px 16px;
+    border: 1px solid #e5b5b5;
+    border-radius: 6px;
+    background-color: #fdf2f2;
+    color: #a33;
+    font-size: 14px;
+}
+
+.error-message ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.error-message li {
+    margin: 4px 0;
+}
