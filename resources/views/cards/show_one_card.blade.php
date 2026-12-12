@@ -13,7 +13,7 @@
 
 @section('content')
 
-    @vite('resources/css/card-details.css')
+    @vite('resources/css/cards/show_one_card.css')
 
     <div class="card-details-container">
 
